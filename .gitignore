@@ -1,0 +1,14 @@
+# Local shop records, backups and credentials
+*.sqlite*
+*.db
+*.db-*
+*.bak
+.env
+.env.*
+
+# Python and operating system files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

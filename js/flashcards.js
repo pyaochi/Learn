@@ -1,0 +1,115 @@
+// Each lesson has two short recall prompts and a synthesis question
+// answered by the lesson's existing key takeaway.
+window.ZTC_FLASHCARDS = {};
+(function () {
+  function deck(id, q1, a1, q2, a2, recap) {
+    ZTC_FLASHCARDS[id] = [[q1, a1], [q2, a2], [recap, ZTC_TAKEAWAYS[id]]];
+  }
+
+  deck("html-1", "What does <p> start?", "A paragraph.", "What will a reader see for <p>2 apples</p>?", "2 apples", "How does a tag differ from an element?");
+  deck("html-2", "Where does the browser get its tab title?", "From <title> inside <head>.", "Where should a visible <h1> go?", "Inside <body>.", "How do you change both the tab title and the visible heading and see your edits?");
+  deck("html-3", "Which heading level belongs directly under an h2?", "h3.", "How do you mark an urgent warning as important?", "Wrap it in <strong>.", "How do you express topic structure, importance and spoken emphasis?");
+  deck("html-4", "Which list suits steps in a recipe?", "An ordered list, <ol>.", "What link text is clearer than “Click here” for a menu?", "For example, “View the café menu”.", "How do order and descriptive links help readers navigate?");
+  deck("html-5", "What describes an image when it cannot load?", "The alt attribute.", "What alt text suits a purely decorative swirl?", "alt=\"\" — an empty alternative.", "How do you decide what to put in alt?");
+  deck("html-6", "Where does the page’s primary content belong?", "Inside <main>.", "Which element fits a self-contained news story?", "<article>.", "How do main, article and section divide a page?");
+  deck("html-7", "A label has for=\"qty\". What should the input’s id be?", "qty.", "Which attribute supplies the key in submitted form data?", "name.", "How do for, id and name work together?");
+  deck("html-8", "What gives a table a title?", "<caption>.", "How do you identify a column header?", "Use <th scope=\"col\">.", "How can a reader identify what a table cell means?");
+  deck("html-9", "How far up does ../../ go?", "Two folders.", "What does #prices target on the page?", "The element with id=\"prices\".", "How do you read a relative link ending in a fragment?");
+  deck("html-10", "Which key usually moves to the next control?", "Tab. Shift+Tab moves back.", "How can you see which button will receive a key press?", "Look for its visible focus indicator.", "How would you test a page without a mouse?");
+  deck("html-11", "For a minimum of 1, which number just below it should fail?", "0.", "Where must submitted data be checked again?", "On the server.", "How do you test form boundaries and protect submitted data?");
+  deck("html-12", "What does 480w tell the browser?", "The image file is 480 pixels wide.", "Which attribute describes the expected display width?", "sizes.", "How do srcset and sizes help the browser choose an image?");
+  deck("html-13", "Which element offers suggestions while allowing custom text?", "<datalist>.", "What suits a choice between three fixed delivery methods?", "<select> with three options.", "How do you choose between a datalist and a select?");
+  deck("html-14", "Where can a blockquote store the source URL?", "In its cite attribute.", "How do you mark a book title in the text?", "Use the <cite> element.", "What are the two uses of cite in HTML?");
+  deck("html-15", "What suits an optional size guide?", "A popover.", "What suits a confirmation before deleting an order?", "A modal dialog with a way to cancel.", "When should you use a popover or a modal dialog?");
+  deck("html-16", "In the default SVG coordinate system, which way is positive y?", "Down.", "What is the diameter of a circle with radius 12?", "24 units.", "How do you locate and size a circle in an SVG drawing?");
+  deck("html-17", "Which canvas method draws a filled rectangle?", "fillRect().", "In fillRect(5, 10, 20, 30), how wide is the bar?", "20 units.", "How do you draw a bar and make its data accessible?");
+  deck("html-18", "What is the usual home page filename?", "index.html.", "Can a secret key safely go into a published JavaScript file?", "No. Visitors can read the file.", "What should you check before sharing a static site?");
+
+  deck("css-1", "In p { color: red; }, what is the selector?", "p targets paragraph elements.", "What value is assigned to color?", "red.", "How do you read and troubleshoot a CSS declaration?");
+  deck("css-2", "What does .sale.price match?", "One element with both classes.", "What does .sale .price match?", "A price element inside a sale element.", "How does a space change a class selector?");
+  deck("css-3", "What is a unitless line-height of 1.5 multiplied by?", "The element’s font size.", "At 16px, what line height does 1.5 give?", "24px.", "Why does unitless line height work across different font sizes?");
+  deck("css-4", "Which box-sizing value includes padding in the width?", "border-box.", "Does border-box include margins?", "No. Margins sit outside the border.", "What takes up space inside and outside a border-box width?");
+  deck("css-5", "Which property aligns flex items along the main axis?", "justify-content.", "Which property aligns items across that axis?", "align-items.", "How do you choose an alignment property for a flex row?");
+  deck("css-6", "How many boundary lines surround two grid columns?", "Three.", "Which line number counts back to the last explicit line?", "-1.", "How can an item span every explicit grid column?");
+  deck("css-7", "Does min-width: 600px match exactly 600px?", "Yes.", "Which width just below 600px should you check?", "599px.", "Which three widths help test a breakpoint?");
+  deck("css-8", "What might a very long product name reveal?", "Overflow or clipped text.", "How can you test a purchase without a mouse?", "Tab through the controls and activate them with the keyboard.", "What stress tests should a product card pass?");
+  deck("css-9", "How do you reference the custom property --ink?", "var(--ink).", "What value does a child usually get if it has no local --ink?", "Its inherited value.", "How does a local custom property change a component’s colours?");
+  deck("css-10", "What positioning can anchor an absolute badge to its card?", "position: relative on the card.", "Does an absolutely positioned badge reserve space?", "No. It leaves normal flow.", "How do you keep a badge anchored without covering text?");
+  deck("css-11", "What is the middle value of clamp()?", "The preferred size.", "What does clamp(12px, 30px, 20px) produce?", "20px, the maximum.", "How does clamp limit a flexible size?");
+  deck("css-12", "What makes keyboard focus easy to see?", "A visible focus outline.", "How can you communicate a red sold-out state without colour?", "Include the words “Sold out”.", "How do you make interactive states accessible?");
+  deck("css-13", "Which layout works well for rows and columns of cards?", "CSS Grid.", "What could arrange controls in one row inside a card?", "Flexbox.", "How can you combine and test Grid and Flexbox in a catalogue?");
+  deck("css-14", "What happens to text when its parent has opacity: 0.5?", "The text also appears faded.", "What controls transparency in a colour value?", "Its alpha channel.", "How do you fade only the background?");
+  deck("css-15", "Which hiding rule removes the layout box?", "display: none.", "Can an opacity: 0 button still receive clicks?", "Yes.", "How do visibility, display and opacity differ when hiding content?");
+  deck("css-16", "How can text wrap around a left-aligned photo?", "Apply float: left to the photo.", "Which display value helps contain a float?", "flow-root on the parent.", "How can a short paragraph and floated image stay inside one box?");
+  deck("css-17", "Which element gets styled by input + small?", "The small element.", "What relationship does + require?", "The next element sibling under the same parent.", "How do you read an adjacent sibling selector?");
+  deck("css-18", "Which layout suits a single row of navigation links?", "Flexbox.", "What should guide your choice of breakpoint?", "Where the content stops fitting comfortably.", "How do you build an accessible page that adapts to different widths?");
+
+  deck("js-1", "Which error can prevent a script from starting?", "A syntax error.", "When does a runtime error occur?", "While the program is running.", "Where should you start when a script fails?");
+  deck("js-2", "Which declaration allows reassignment?", "let.", "After let a = 2; let b = a; a = 3; what is b?", "2. The number was copied.", "How do const, let and copied numbers behave?");
+  deck("js-3", "What type is an input’s value?", "A string.", "What is Number('2') + 1?", "The number 3.", "Why check for blank input and convert text before adding?");
+  deck("js-4", "Which operator finds leftover apples after packing boxes?", "% gives the remainder.", "How would you store $2.35 in integer cents?", "235.", "How should you calculate quantities and prices before displaying them?");
+  deck("js-5", "How many branches run in one if/else chain?", "At most one.", "Which minimum should come first for discounts at 50 and 100?", "100, since 100 also qualifies for 50.", "Why does the order of discount checks matter?");
+  deck("js-6", "What does i++ do?", "Increases i by one.", "Starting at 0, which values pass i < 3 with i++?", "0, 1 and 2.", "What three parts should you check before running a loop?");
+  deck("js-7", "Which keyword sends a result back to the caller?", "return.", "What does a normal function return if it reaches the end?", "undefined.", "How does logging a result differ from returning it?");
+  deck("js-8", "What index holds the first item?", "0.", "Which indexes does slice(1, 3) copy from a four-item array?", "1 and 2.", "How do slice and splice differ?");
+  deck("js-9", "How do you read a known price property on item?", "item.price.", "If key is 'apple', how do you read that key from stock?", "stock[key].", "When should you use dot notation or brackets?");
+  deck("js-10", "What should you pass to a click listener to run later?", "A function, such as addApple.", "Which property updates the visible text of a counter?", "textContent.", "In what order should a click update a counter and the page?");
+  deck("js-11", "What lets a returned function remember local variables?", "A closure.", "Do two counters created with separate local counts share a count?", "No. Each call creates its own local count.", "Why can a counter factory produce independent counters?");
+  deck("js-12", "Which array method keeps only items that pass a test?", "filter().", "How can you transform each price into cents?", "Use map() with a conversion function.", "How do filter, map and reduce work together for a total?");
+  deck("js-13", "What converts JSON text to a JavaScript value?", "JSON.parse().", "Can valid JSON contain a price of the wrong type?", "Yes. For example, a price might be a string.", "What checks are needed before trusting JSON data?");
+  deck("js-14", "Does fetch always reject on HTTP 404?", "No. It can resolve with a response.", "Which response property indicates HTTP success?", "response.ok.", "What sequence should you follow to fetch and read JSON?");
+  deck("js-15", "Why keep calculations separate from page code?", "You can test them without rendering the page.", "What three whole quantities test a minimum of 10?", "9, 10 and 11.", "How do you make a discount rule easy to test?");
+  deck("js-16", "What does indexOf return for a missing match?", "-1.", "What does index 0 mean?", "A match at the start.", "How do you safely use indexOf before slicing text?");
+  deck("js-17", "What unit does Date.now() use?", "Milliseconds.", "Can a timer callback run later than requested?", "Yes, if the event loop is busy.", "How do you measure elapsed time accurately when callbacks run late?");
+  deck("js-18", "What is the size of new Set([2, 2, 3])?", "2.", "Which collection associates each key with a value?", "Map.", "How do Set and Map store and count entries?");
+  deck("js-19", "Which regular expression anchor marks the start?", "^.", "Which anchor marks the end?", "$.", "How do you validate the entire product code and test the rule?");
+  deck("js-20", "Which browser store usually survives closing a tab?", "localStorage.", "Where should a shop keep shared stock counts?", "In a server database.", "How do you choose a safe place for browser and shop data?");
+  deck("js-21", "What can catch a failed JSON parse?", "A try/catch block.", "What can an empty basket loader return if saved data is invalid?", "A safe default such as an empty array.", "How can your app keep working when browser storage fails?");
+
+  deck("oop-1", "What should you identify before designing an object?", "Its responsibility.", "A sale changes stock and units sold. How many operations should the caller need?", "One sale operation.", "Why group related state changes into one operation?");
+  deck("oop-2", "What describes how to build a basket object?", "A class.", "What is one basket created from a class called?", "An instance.", "Can two instances have identical contents but different identities?");
+  deck("oop-3", "In cart.add(), which object receives the call?", "cart.", "What does this usually refer to in that ordinary method call?", "The receiving cart object.", "How do you determine this for a method called on a basket?");
+  deck("oop-4", "When is a JavaScript default parameter used?", "When the argument is omitted or undefined.", "Will a default size of 5 reject -1?", "No. Validate it explicitly.", "Why does a constructor need both defaults and validation?");
+  deck("oop-5", "What prefix marks a private JavaScript field?", "#, as in #items.", "How can you return a shallow copy of an items array?", "For example, return [...this.#items].", "How can callers change a private list through a public getter?");
+  deck("oop-6", "What calls the parent constructor in JavaScript?", "super().", "How can a child method invoke the parent’s save method?", "super.save().", "How do you initialise and extend a derived JavaScript class?");
+  deck("oop-7", "What lets different objects respond to the same method call?", "Polymorphism.", "Must every delivery service calculate its fee the same way?", "No. They can use different rules behind a shared interface.", "What must compatible implementations agree on?");
+  deck("oop-8", "Does const b = a clone an object?", "No. Both names reference the same object.", "What does {...a} copy?", "The outer object’s own enumerable properties.", "Why can editing a nested object affect both copies?");
+  deck("oop-9", "How can a checkout accept different delivery services?", "Pass in the service it should use.", "What can stand in for a real service in a test?", "A compatible fake that returns a known fee.", "How does passing in a collaborator make behaviour interchangeable?");
+  deck("oop-10", "What is a rule that must stay true after each update called?", "An invariant.", "When should a setter reject negative stock?", "Before changing the stored value.", "How can a setter protect an invariant and avoid calling itself?");
+  deck("oop-11", "What can a detached JavaScript method lose?", "Its original this value.", "Which method creates a function tied to a receiver?", "bind().", "Why save the bound callback when registering an event listener?");
+  deck("oop-12", "What should stock be after rejecting a sale of 4 from 2?", "Still 2.", "Besides a method’s return value, what should you test?", "The state after the call.", "How do you verify a failed sale had no unwanted effects?");
+  deck("oop-13", "Which Python method supplies friendly text for str(obj)?", "__str__.", "What must __len__ return?", "A nonnegative integer.", "What return types do Python’s representation and length methods require?");
+  deck("oop-14", "Which Python operator tests identity?", "is.", "Which special method defines equality for ==?", "__eq__.", "How can distinct Python instances compare equal?");
+  deck("oop-15", "What does a Python instance method receive first?", "The instance, conventionally named self.", "Which decorator supplies the class as the first argument?", "@classmethod.", "How do instance, class and static methods receive arguments?");
+  deck("oop-16", "Which special method makes a Python object callable?", "__call__.", "Does defining a nested class automatically create an instance of it?", "No. Instantiate it separately.", "How do nested classes and callable instances organise state and behaviour?");
+  deck("oop-17", "What suits a one-off tax calculation?", "A plain function.", "What suits a basket with several operations protecting shared stock rules?", "A class.", "How do you choose between a function and a class?");
+  deck("oop-18", "Which pattern chooses what object to create?", "Factory.", "Which pattern alerts subscribers to changes?", "Observer.", "How do factory, strategy and observer solve different design problems?");
+
+  deck("py-1", "What does Python look up in print(apple)?", "The name apple.", "How do you print the literal word apple?", "print('apple').", "How can you diagnose a missing-quotation error?");
+  deck("py-2", "Which side of an assignment is evaluated first?", "The right-hand side.", "If a is 2 and b is 5, what does a, b = b, a leave in a?", "5.", "Why can Python swap two names in one statement?");
+  deck("py-3", "What type does input() return?", "A string.", "How can you turn ' 2 ' into a whole number?", "int(' 2 '.strip()).", "How do you clean, convert and display user input?");
+  deck("py-4", "Which operator gives the whole number of full boxes?", "// for positive quantities.", "What is 12 % 5?", "2 apples left over.", "How many full boxes of five and leftovers come from 17 apples?");
+  deck("py-5", "How do you check a positive quantity against available stock?", "0 < qty <= stock.", "What groups Python statements under an if?", "Indentation.", "How do you check a quantity and control which lines run?");
+  deck("py-6", "Which numbers does range(1, 4) produce?", "1, 2 and 3.", "How can you number rows starting at one?", "enumerate(items, start=1).", "How do range and enumerate help control loop numbering?");
+  deck("py-7", "Which can you append to: a list or a tuple?", "A list.", "Does items[:] deeply copy nested lists?", "No. The outer list is copied.", "How do lists, tuples and shallow copies differ?");
+  deck("py-8", "Which collection keeps just one of each fruit?", "A set.", "How can you read a missing count as zero?", "counts.get(key, 0).", "Which structures suit counting fruit and tracking unique names?");
+  deck("py-9", "When is a default list created?", "Once, when the function is defined.", "What default can signal that a new list is needed?", "None.", "How do you avoid sharing one customer’s basket with the next?");
+  deck("py-10", "Which exception does int('apple') raise?", "ValueError.", "Where can you catch an error to skip just one row?", "Inside the loop.", "How do you process a file containing one invalid number?");
+  deck("py-11", "Which part of a comprehension keeps matching items?", "The if condition.", "Does sorted(items) change the original list?", "No. It returns a new sorted list.", "How do you read a comprehension and sort its output?");
+  deck("py-12", "What makes another module’s definitions available?", "An import statement.", "What isolates each project’s installed packages?", "A virtual environment.", "How do imports and virtual environments support reuse?");
+  deck("py-13", "Where should each basket initialise its own items list?", "In __init__, using self.items = [].", "What can happen if items = [] is defined on the class?", "Instances may share one list.", "How do you keep each instance’s data separate?");
+  deck("py-14", "Which keyword pauses a generator and supplies a value?", "yield.", "How do you request the next value from generator g?", "next(g).", "What happens as you advance and exhaust a generator?");
+  deck("py-15", "When should a row be validated?", "Before adding it to the totals.", "What can check an expected result in a test?", "An assert statement.", "How should you separate tests from checks on incoming data?");
+  deck("py-16", "What type collects *args?", "A tuple.", "What type collects **kwargs?", "A dictionary.", "How do stars differ in function definitions and calls?");
+  deck("py-17", "What stops a recursive function from calling itself again?", "A base case.", "If the base case is zero, how can positive n move closer?", "Call the function with n - 1.", "How do you design and test recursion that terminates?");
+  deck("py-18", "What does a function decorator commonly supply?", "A replacement function that wraps the original.", "What happens if the wrapper forgets to return the result?", "The caller receives None if the wrapper falls through.", "How can a decorator add behaviour while preserving the result?");
+  deck("py-19", "Which set operation finds shared elements?", "Intersection.", "How do you create an empty set?", "set(). Empty braces create a dictionary.", "How do union, intersection and difference change sets?");
+  deck("py-20", "Which HTTP method commonly reads a resource?", "GET.", "Which status code means a resource was not found?", "404.", "How does a route turn a request into a response?");
+  deck("py-21", "Which typical value is less sensitive to one extreme price?", "The median.", "What should you keep when skipping invalid rows?", "A record of the excluded rows and reasons.", "How do you prepare messy data for a reliable summary?");
+  deck("py-22", "What does grouping sales by fruit use as the key?", "The fruit name.", "Which pandas method groups rows by a column?", "groupby().", "How do you turn grouped rows into a meaningful chart?");
+  deck("py-23", "What are a model’s input values called?", "Features.", "Why reserve examples the model never trains on?", "To test how well it handles unseen data.", "How do features, labels, training and testing fit together?");
+  deck("py-24", "What does a dry run show?", "Planned changes without actually making them.", "What does idempotent mean for a file organiser?", "Running it again on unchanged input produces no extra changes.", "How do you automate file handling safely?");
+  deck("py-25", "What does HTTP 429 tell you to do?", "Slow down and respect the service’s retry instructions.", "Where should a script read a private API key from?", "For example, an environment variable.", "What should you check before collecting data from a website?");
+  deck("py-26", "What should you check before calling max() without a default?", "That the collection has at least one item.", "What explains why some input rows are missing from a total?", "A count or log of skipped rows and their reasons.", "What makes a generated report trustworthy?");
+  deck("py-27", "Which file commonly lists Python package requirements?", "requirements.txt.", "What should you do if a private key is committed publicly?", "Revoke or rotate it immediately.", "What should you isolate, commit and protect before deploying?");
+})();

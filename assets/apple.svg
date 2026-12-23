@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="apple-title">
+  <title id="apple-title">A red apple with a green leaf</title>
+  <ellipse cx="80" cy="146" rx="44" ry="8" fill="#1E2B24" opacity="0.12"/>
+  <circle cx="80" cy="94" r="49" fill="#A93525"/>
+  <path d="M40 80 C47 52 72 38 96 45 C117 52 131 71 131 93 C131 112 120 126 102 124 C88 122 76 127 62 122 C45 116 34 99 40 80Z" fill="#D2573F"/>
+  <ellipse cx="66" cy="67" rx="12" ry="6" transform="rotate(-32 66 67)" fill="#F8C3B0" opacity="0.76"/>
+  <path d="M80 52 C79 38 73 28 65 20" stroke="#5C3A22" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M75 36 C89 18 109 14 124 19 C116 36 97 43 75 36Z" fill="#3F7A4C"/>
+  <path d="M82 32 C95 24 106 20 117 19" stroke="#8BBC8E" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

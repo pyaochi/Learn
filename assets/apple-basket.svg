@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-labelledby="basket-title basket-desc">
+  <title id="basket-title">A wicker basket holding two red apples</title>
+  <desc id="basket-desc">A simple illustration of a woven basket with exactly two apples, green leaves, and a small tag that reads 2 apples.</desc>
+
+  <!-- warm backdrop shapes -->
+  <circle cx="404" cy="94" r="72" fill="#E9BC72" opacity="0.78"/>
+  <circle cx="404" cy="94" r="49" fill="#F2CE8E" opacity="0.62"/>
+  <path d="M0 330 C120 300 380 300 520 334 L520 400 L0 400 Z" fill="#E4D2B5"/>
+  <ellipse cx="262" cy="354" rx="158" ry="24" fill="#2B352D" opacity="0.14"/>
+
+  <!-- basket handle -->
+  <path d="M168 214 C168 84 354 84 354 214" fill="none" stroke="#8B5935" stroke-width="20" stroke-linecap="round"/>
+  <path d="M168 214 C168 84 354 84 354 214" fill="none" stroke="#B97F4C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M174 198 C186 124 334 124 348 198" fill="none" stroke="#E0AE75" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 13" opacity="0.75"/>
+
+  <!-- back apple -->
+  <g>
+    <circle cx="303" cy="194" r="56" fill="#B84230"/>
+    <path d="M258 176 C268 151 296 137 320 145 C343 153 356 172 356 194 C356 212 345 226 329 224 C312 221 298 227 282 222 C266 216 252 198 258 176Z" fill="#CC5641"/>
+    <ellipse cx="286" cy="164" rx="12" ry="6" transform="rotate(-32 286 164)" fill="#F6B9A4" opacity="0.72"/>
+    <path d="M302 146 C303 132 309 122 318 114" stroke="#5C3A22" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M312 131 C330 110 352 114 361 123 C348 137 327 141 312 131Z" fill="#4D8455"/>
+    <path d="M316 129 C332 122 345 121 355 123" stroke="#86B889" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- front apple -->
+  <g>
+    <circle cx="216" cy="198" r="58" fill="#A93525"/>
+    <path d="M168 181 C178 152 205 138 230 144 C253 150 268 170 270 193 C272 213 260 228 242 225 C226 222 211 229 195 223 C176 217 162 201 168 181Z" fill="#D2573F"/>
+    <ellipse cx="197" cy="166" rx="13" ry="6.5" transform="rotate(-34 197 166)" fill="#F7C0AB" opacity="0.78"/>
+    <path d="M214 147 C212 132 205 121 196 113" stroke="#5C3A22" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M206 132 C220 112 240 104 258 108 C252 126 232 138 206 132Z" fill="#3F7A4C"/>
+    <path d="M212 128 C226 119 239 113 250 111" stroke="#86B889" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- basket body -->
+  <defs>
+    <clipPath id="basket-body-clip">
+      <path d="M147 230 L373 230 L350 342 Q347 360 326 362 L194 362 Q173 360 170 342 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M147 230 L373 230 L350 342 Q347 360 326 362 L194 362 Q173 360 170 342 Z" fill="#B77644"/>
+  <g clip-path="url(#basket-body-clip)" fill="none" stroke="#965C31" stroke-width="4" opacity="0.85">
+    <path d="M135 250 Q260 270 385 250"/>
+    <path d="M140 274 Q260 296 380 274"/>
+    <path d="M146 298 Q260 322 374 298"/>
+    <path d="M150 322 Q260 348 370 322"/>
+    <path d="M155 346 Q260 372 365 346"/>
+    <path d="M175 230 L190 365"/>
+    <path d="M208 230 L218 365"/>
+    <path d="M241 230 L245 365"/>
+    <path d="M275 230 L275 365"/>
+    <path d="M308 230 L302 365"/>
+    <path d="M340 230 L330 365"/>
+  </g>
+  <g clip-path="url(#basket-body-clip)" fill="none" stroke="#D9A067" stroke-width="2.5" opacity="0.68">
+    <path d="M135 262 Q260 284 385 262"/>
+    <path d="M142 286 Q260 310 378 286"/>
+    <path d="M147 310 Q260 336 372 310"/>
+    <path d="M152 334 Q260 360 367 334"/>
+  </g>
+
+  <!-- basket rim -->
+  <rect x="132" y="212" width="256" height="28" rx="14" fill="#9C6238"/>
+  <rect x="136" y="215" width="248" height="12" rx="6" fill="#C08753"/>
+  <path d="M148 230 H372" stroke="#7B4A29" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- hanging tag -->
+  <g transform="rotate(5 350 262)">
+    <path d="M350 244 C348 256 351 267 357 279" fill="none" stroke="#6D4B30" stroke-width="2.5"/>
+    <rect x="322" y="275" width="108" height="38" rx="9" fill="#FFF9EE" stroke="#D8C6AA" stroke-width="1.5"/>
+    <circle cx="337" cy="294" r="4.5" fill="#C4553B"/>
+    <text x="349" y="299" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" fill="#26382E">2 apples</text>
+  </g>
+
+  <!-- small ground details -->
+  <path d="M88 358 C100 344 118 340 132 344 C122 358 106 364 88 358Z" fill="#7FA57F" opacity="0.72"/>
+  <path d="M420 360 C432 346 448 344 462 348 C450 360 436 366 420 360Z" fill="#C7A36A" opacity="0.6"/>
+</svg>
